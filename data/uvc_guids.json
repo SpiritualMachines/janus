@@ -1,0 +1,13 @@
+{
+  "comment": "UVC Extension Unit GUIDs. Keys are lowercase GUID strings in xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx format.",
+  "legitimate": {
+    "0f3f95dc-2632-4c4e-92c9-a04782f43bc8": {"vendor": "Microsoft", "note": "Face Authentication Extension"},
+    "9aea26b0-62d5-4a08-8c8a-1f19b2174e83": {"vendor": "Microsoft", "note": "Microsoft UVC Extension"},
+    "6994b8a8-9f02-4037-bfea-21a85b9b312a": {"vendor": "Logitech", "note": "Pan/Tilt Extension"},
+    "a29e7641-de04-47e3-8b2b-f4341aff003b": {"vendor": "Logitech", "note": "Motor Control Extension"},
+    "23e49ed0-1178-4f31-ae52-d2fb8a8d3b48": {"vendor": "Various", "note": "UVC H.264 Encoding Extension"},
+    "14b12c5a-8fd3-4a33-a29b-55cc58c69cc0": {"vendor": "Intel", "note": "RealSense Extension"},
+    "a7a46d8a-0e33-4b5f-8f4a-1f2f0f8f0f8f": {"vendor": "Sunplus", "note": "Sunplus Imaging Extension"}
+  },
+  "suspicious": {}
+}

@@ -1,0 +1,24 @@
+{
+  "comment": "Known BadUSB and malicious USB tool VID:PIDs. VIDs and PIDs in decimal.",
+  "vendors": {
+    "11063": {
+      "name": "Hak5",
+      "note": "Hak5 attack hardware — Rubber Ducky, Bash Bunny, LAN Turtle, etc.",
+      "products": {
+        "1": "USB Rubber Ducky",
+        "2": "USB Rubber Ducky v2",
+        "3": "Bash Bunny",
+        "4": "Bash Bunny Mark II",
+        "12": "LAN Turtle"
+      }
+    }
+  },
+  "devices": [
+    {
+      "vid": 1452,
+      "pid": 545,
+      "name": "Fake Apple HID (05ac:0221)",
+      "note": "Commonly spoofed VID:PID in BadUSB PoC devices"
+    }
+  ]
+}
